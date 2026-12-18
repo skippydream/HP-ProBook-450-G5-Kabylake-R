@@ -50,7 +50,6 @@ Wi-Fi uses `itlwm.kext`, so you also need the [HeliPort](https://github.com/Open
 - Built-in keyboard (with special function keys)
 - Built-in trackpad (Full gestures)
 - Audio Control Hotkeys
-- HDMI Video and Audio
 - Integrated Camera
 - Wifi (with HeliPort), Ethernet and Bluetooth
 - Native audio with AppleALC, including headphone
@@ -60,6 +59,11 @@ Wi-Fi uses `itlwm.kext`, so you also need the [HeliPort](https://github.com/Open
 - USB 3.0 Ports
 - Audio on internal speaker and headphone
 - Sleep and Wake 
+
+### Should be working, but not tested:
+- HDMI Video and Audio
+- USB-C Port
+- Headset mic on the combo jack
 
 ### Notes:
 - `NVMeFix.kext` is not included because this laptop uses a SATA SSD. Add it if yours is NVMe.
