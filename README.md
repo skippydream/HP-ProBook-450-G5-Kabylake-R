@@ -17,7 +17,7 @@ Wi-Fi uses `itlwm.kext`, so you also need the [HeliPort](https://github.com/Open
 - 16GB DDR4-2400 MHz RAM
 - Samsung 850 EVO M.2 250GB SSD (SATA)
 - 15.6 Full HD Display
-- Synaptics PS2 TouchPad
+- I2C HID TouchPad (VoodooI2C)
 - Intel Dual Band Wi-Fi and Bluetooth Card
 - 2 USB 3.0 Ports, 1 USB 2.0 Port
 - HDMI Port
